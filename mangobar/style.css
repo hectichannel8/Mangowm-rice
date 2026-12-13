@@ -1,0 +1,159 @@
+/* =========================================================
+ * mangobar style (only modules/properties this bar supports)
+ *
+ * Modules: bar / tags / layout / title / overview /
+ *          clock / cpu / mem / brightness / volume /
+ *          network / keymode / keyboardlayout / tray / custom-<name>
+ * Tag states: tags.active / tags.occupied / tags.urgent / tags.empty
+ * Network states: network.connected / network.disconnected /
+ *                 network.wifi / network.ethernet
+ * Properties: color / background / padding / margin / border-radius /
+ *             min-width / font-family / font-size / font-weight
+ * ========================================================= */
+
+/* ==================== Font ==================== */
+/* font-family / font-size / font-weight.
+ * The config.jsonc "font" value is the fallback when CSS sets no font. */
+* {
+    font-family: "Maple Mono NF CN";
+    font-size: 13px;
+    font-weight: bold;
+}
+
+* {
+    color: #1b1a1a;
+    background-color: #FDBE02;
+    padding: 0px 5px;
+    margin: 1px 1px;
+    border-radius: 10px;
+}
+
+#bar {
+    background: none;
+    margin: 1px 5px;
+}
+
+#bar.sel {
+    background: none;
+}
+
+#tags {
+    padding: 0px 13px;
+    margin: 0px 2px;
+}
+
+#tags.active {
+
+    color: #1b1a1a;
+}
+#tags.occupied {
+    
+    color: #ebdbb2;
+}
+#tags.urgent {
+    
+    color: #1b1a1a;
+}
+#tags.empty {
+    
+    color: #ebdbb2;
+}
+
+/* Overview mode */
+#overview {
+    
+    color: #1b1a1a;
+}
+
+/* Layout symbol */
+#layout {
+    
+    color: #111111;
+    min-width: 34px;
+    margin: 5px 5px;
+}
+
+/* Window title */
+#title {
+    
+    color: #111111;
+}
+
+/* Right-side system modules */
+#clock {
+    
+    color: #1b1a1a;
+}
+/* Date module (clock#date), separate from time */
+#clock.date {
+    
+    color: #1b1a1a;
+}
+#cpu {
+    padding: 0px 15px;
+    
+    color: #1b1a1a;
+}
+#mem {
+    
+    color: #1b1a1a;
+}
+#brightness {
+    
+    color: #1b1a1a;
+}
+#volume {
+    
+    color: #1b1a1a;
+}
+#network {
+    
+    color: #1b1a1a;
+}
+/* Network link states: swap the icon/colors per connection type. */
+#network.wifi {
+    
+    color: #1b1a1a;
+}
+#network.ethernet {
+    
+    color: #1b1a1a;
+}
+#network.disconnected {
+    
+    color: #1b1a1a;
+}
+#keymode {
+    
+    color: #1b1a1a;
+}
+#keyboardlayout {
+    
+    color: #1b1a1a;
+}
+
+/* Custom modules use #custom-<name> (e.g. custom/power -> #custom-power) */
+#custom-power {
+    margin: 0px 5px;
+    
+    color: #000000;
+}
+
+#tray {
+    
+    padding: 0px 15px;
+}
+
+menu {
+    
+    border-color: #ebdbb2;
+    border-radius: 10px;
+    font-size: 14px;
+}
+menuitem {
+    color: #ebdbb2;
+}
+menuitem:hover {
+    color: #1b1a1a;
+    background-color: #b8bb26;
+}
